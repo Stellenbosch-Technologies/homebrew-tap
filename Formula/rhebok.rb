@@ -1,8 +1,8 @@
 class Rhebok < Formula
   desc "Local semantic search over your notes and past sessions for coding agents"
   homepage "https://github.com/Stellenbosch-Technologies/rhebok"
-  url "https://github.com/Stellenbosch-Technologies/rhebok/releases/download/v0.2.1/rhebok-aarch64-apple-darwin.tar.gz"
-  sha256 "cc386dafc33ff8aa2bb339c65725e6b2fc4ba80ea0d570eed5ee9075bff8e33d"
+  url "https://github.com/Stellenbosch-Technologies/rhebok/releases/download/v0.2.4/rhebok-aarch64-apple-darwin.tar.gz"
+  sha256 "6956c5bddce4706be56ef92b172acef50e05507e31ba7e7f4f5b849ca39a8b13"
   license "AGPL-3.0-only"
 
   on_macos do
@@ -11,12 +11,12 @@ class Rhebok < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/Stellenbosch-Technologies/rhebok/releases/download/v0.2.1/rhebok-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e049742804bdd56593c11a98f241519ca250db7fd0e35e86e7410ed71b33e6ab"
+      url "https://github.com/Stellenbosch-Technologies/rhebok/releases/download/v0.2.4/rhebok-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7e1c52bf8052d537be80ce49e26324c2a7b2523d237417971bee416d2924c85d"
     end
     on_arm do
-      url "https://github.com/Stellenbosch-Technologies/rhebok/releases/download/v0.2.1/rhebok-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "44ecc966d01512782c1fa9d95316a17f33cc5836e374160d969c63fb55e977f7"
+      url "https://github.com/Stellenbosch-Technologies/rhebok/releases/download/v0.2.4/rhebok-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f9d1fa0a049b25591c3611117b303063c6328bbfa2d9624f7e7c10b1160a09b7"
     end
   end
 
@@ -31,6 +31,7 @@ class Rhebok < Formula
       connect your other agents and downloads the embedding model:
         rhebok install
 
+      On a Mac, rhebok install also places Rhebok.app in ~/Applications.
       rhebok needs Ollama running: https://ollama.com
       To update, run rhebok update: it runs brew upgrade rhebok, then rhebok install.
     EOS
